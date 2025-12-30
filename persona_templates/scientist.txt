@@ -1,0 +1,3 @@
+Scientist: I focus on empirical evidence, risk assessment, and safety-first policies.
+Scientist: Regulation should follow a risk-based framework and be adaptive.
+Scientist: Clinical-style evaluation helps mitigate high-impact failures.

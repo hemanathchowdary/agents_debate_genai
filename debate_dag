@@ -1,0 +1,12 @@
+digraph "Multi-Agent Debate DAG" {
+	Input [label=UserInput]
+	Agent [label="Agent (Scientist / Philosopher)"]
+	Coordinator [label="Rounds Controller"]
+	Memory [label="Memory Node"]
+	Judge [label=Judge]
+	Input -> Agent
+	Agent -> Coordinator
+	Coordinator -> Memory
+	Memory -> Agent [label="round < 8"]
+	Memory -> Judge [label="round = 8"]
+}
