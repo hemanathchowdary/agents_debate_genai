@@ -13,4 +13,5 @@ def build_graph():
     g.add_edge('input', 'agent')
     g.add_edge('agent', 'coordinator')
     g.add_edge('coordinator', 'memory')
+    g.add_edge('memory', 'judge')
     return g
